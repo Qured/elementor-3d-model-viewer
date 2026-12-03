@@ -1,0 +1,357 @@
+# Elementor 3D Model Viewer - Translation Template
+# Copyright (C) 2024
+# This file is distributed under the same license as the Elementor 3D Model Viewer plugin.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Elementor 3D Model Viewer 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: elementor-3d-model.php:48
+msgid "Elementor 3D Model Viewer"
+msgstr ""
+
+#: elementor-3d-model.php:52
+msgid "\"%1$s\" requires \"%2$s\" to be installed and activated."
+msgstr ""
+
+#: elementor-3d-model.php:58
+msgid "\"%1$s\" requires \"%2$s\" version 3.5.0 or greater."
+msgstr ""
+
+#: elementor-3d-model.php:105
+msgid "3D Model Settings"
+msgstr ""
+
+#: elementor-3d-model.php:109
+msgid "3D Model File"
+msgstr ""
+
+#: elementor-3d-model.php:112
+msgid "Upload a .glb or .gltf 3D model file"
+msgstr ""
+
+#: elementor-3d-model.php:123
+msgid "Preview Image (Poster)"
+msgstr ""
+
+#: elementor-3d-model.php:126
+msgid "Image shown while model loads"
+msgstr ""
+
+#: elementor-3d-model.php:133
+msgid "Initial Camera Position"
+msgstr ""
+
+#: elementor-3d-model.php:136
+msgid "Set initial camera position (x, y, z)"
+msgstr ""
+
+#: elementor-3d-model.php:149
+msgid "Add Position"
+msgstr ""
+
+#: elementor-3d-model.php:154
+msgid "X"
+msgstr ""
+
+#: elementor-3d-model.php:160
+msgid "Y"
+msgstr ""
+
+#: elementor-3d-model.php:166
+msgid "Z"
+msgstr ""
+
+#: elementor-3d-model.php:173
+msgid "Lighting Setup"
+msgstr ""
+
+#: elementor-3d-model.php:176
+msgid "Configure scene lighting"
+msgstr ""
+
+#: elementor-3d-model.php:184
+msgid "Ambient Light Color"
+msgstr ""
+
+#: elementor-3d-model.php:190
+msgid "Ambient Light Intensity"
+msgstr ""
+
+#: elementor-3d-model.php:196
+msgid "Directional Light Color"
+msgstr ""
+
+#: elementor-3d-model.php:202
+msgid "Directional Light Intensity"
+msgstr ""
+
+#: elementor-3d-model.php:208
+msgid "Directional Light Position"
+msgstr ""
+
+#: elementor-3d-model.php:213
+msgid "Set Position"
+msgstr ""
+
+#: elementor-3d-model.php:227
+msgid "Background Color"
+msgstr ""
+
+#: elementor-3d-model.php:230
+msgid "Scene background color"
+msgstr ""
+
+#: elementor-3d-model.php:239
+msgid "Auto Rotate"
+msgstr ""
+
+#: elementor-3d-model.php:242
+msgid "Enable automatic model rotation"
+msgstr ""
+
+#: elementor-3d-model.php:249
+msgid "Auto Rotate Speed"
+msgstr ""
+
+#: elementor-3d-model.php:252
+msgid "Rotation speed (radians per frame)"
+msgstr ""
+
+#: elementor-3d-model.php:262
+msgid "Enable Orbit Controls"
+msgstr ""
+
+#: elementor-3d-model.php:265
+msgid "Allow user to rotate/zoom/pan the model"
+msgstr ""
+
+#: elementor-3d-model.php:274
+msgid "Enable Shadows"
+msgstr ""
+
+#: elementor-3d-model.php:277
+msgid "Enable shadow rendering"
+msgstr ""
+
+#: elementor-3d-model.php:286
+msgid "On"
+msgstr ""
+
+#: elementor-3d-model.php:287
+msgid "Off"
+msgstr ""
+
+#: elementor-3d-model.php:294
+msgid "Enabled"
+msgstr ""
+
+#: elementor-3d-model.php:295
+msgid "Disabled"
+msgstr ""
+
+#: elementor-3d-model.php:304
+msgid "Configure 3D model settings for this post"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:46
+msgid "3D Model Viewer"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:59
+msgid "Model Source"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:64
+msgid "ACF Field (Current Post)"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:65
+msgid "Custom URL"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:66
+msgid "Media Library"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:71
+msgid "ACF Field Name"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:74
+msgid "The ACF field name that contains the 3D model file (default: model_file)"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:80
+msgid "Model URL"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:86
+msgid "Model File"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:92
+msgid "Preview Image (Poster)"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:100
+msgid "Camera Settings"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:105
+msgid "Camera X Position"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:112
+msgid "Camera Y Position"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:119
+msgid "Camera Z Position"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:126
+msgid "Field of View"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:133
+msgid "Lighting"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:138
+msgid "Ambient Light Color"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:145
+msgid "Ambient Light Intensity"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:152
+msgid "Directional Light Color"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:159
+msgid "Directional Light Intensity"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:166
+msgid "Directional Light X"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:173
+msgid "Directional Light Y"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:180
+msgid "Directional Light Z"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:187
+msgid "Behavior"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:192
+msgid "Auto Rotate"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:199
+msgid "Auto Rotate Speed"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:206
+msgid "Enable Orbit Controls"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:213
+msgid "Enable Shadows"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:220
+msgid "Enable Damping (Smooth Controls)"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:227
+msgid "Damping Factor"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:235
+msgid "Container"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:240
+msgid "Width"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:252
+msgid "Height"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:265
+msgid "Border Radius"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:273
+msgid "Background Color"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:281
+msgid "Loading Indicator"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:286
+msgid "Loading Spinner Color"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:293
+msgid "Loading Background"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:300
+msgid "Loading Text Color"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:309
+msgid "Error Message"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:314
+msgid "Error Background"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:321
+msgid "Error Text Color"
+msgstr ""
+
+#: widgets/class-3d-model-widget.php:328
+msgid "Error Border Color"
+msgstr ""
+
+#: assets/js/3d-model-widget.js:135
+msgid "Loading 3D Model..."
+msgstr ""
+
+#: assets/js/3d-model-widget.js:175
+msgid "Three.js library not loaded. Please check plugin configuration."
+msgstr ""
+
+#: assets/js/3d-model-widget.js:181
+msgid "No 3D model URL provided. Please configure the widget."
+msgstr ""
+
+#: assets/js/3d-model-widget.js:256
+msgid "GLTFLoader not available. Please check plugin configuration."
+msgstr ""
+
+#: assets/js/3d-model-widget.js:272
+msgid "Failed to load 3D model: "
+msgstr ""

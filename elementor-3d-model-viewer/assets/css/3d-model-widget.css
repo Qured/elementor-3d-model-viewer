@@ -1,0 +1,180 @@
+/**
+ * Elementor 3D Model Widget - Styles
+ */
+
+/* Container */
+.elementor-3d-model-wrapper {
+    width: 100%;
+    max-width: 100%;
+}
+
+.elementor-3d-model-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+}
+
+/* Canvas */
+.elementor-3d-model-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Loading Overlay */
+.elementor-3d-model-loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.elementor-3d-model-loading-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* Loading Spinner */
+.elementor-3d-model-loader {
+    width: 48px;
+    height: 48px;
+    border: 4px solid #e0e0e0;
+    border-top-color: #0073aa;
+    border-radius: 50%;
+    animation: elementor-3d-model-spin 1s linear infinite;
+    margin-bottom: 16px;
+}
+
+@keyframes elementor-3d-model-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Loading Text */
+.elementor-3d-model-loading-text {
+    font-size: 14px;
+    color: #333333;
+    font-weight: 500;
+    text-align: center;
+    max-width: 80%;
+}
+
+/* Error Message */
+.elementor-3d-model-error {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #fff0f0;
+    border: 1px solid #cc0000;
+    border-radius: 8px;
+    color: #cc0000;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    z-index: 20;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: none;
+}
+
+.elementor-3d-model-error.visible {
+    display: block;
+}
+
+/* Responsive adjustments */
+@media ( max-width: 768px ) {
+    .elementor-3d-model-container {
+        height: 300px;
+    }
+
+    .elementor-3d-model-loader {
+        width: 40px;
+        height: 40px;
+        border-width: 3px;
+    }
+
+    .elementor-3d-model-loading-text {
+        font-size: 13px;
+    }
+}
+
+@media ( max-width: 480px ) {
+    .elementor-3d-model-container {
+        height: 250px;
+    }
+}
+
+/* Editor Preview Styles */
+.elementor-editor-active .elementor-3d-model-canvas {
+    /* In editor, show preview image as background */
+    background-size: cover;
+    background-position: center;
+}
+
+/* High DPI displays */
+@media ( -webkit-min-device-pixel-ratio: 2 ), ( min-resolution: 192dpi ) {
+    .elementor-3d-model-loader {
+        border-width: 3px;
+    }
+}
+
+/* Reduced motion */
+@media ( prefers-reduced-motion: reduce ) {
+    .elementor-3d-model-loader {
+        animation: none;
+        border-top-color: transparent;
+    }
+
+    .elementor-3d-model-loading-overlay::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 48px;
+        height: 48px;
+        margin: -24px 0 0 -24px;
+        border: 4px solid #e0e0e0;
+        border-top-color: #0073aa;
+        border-radius: 50%;
+    }
+}
+
+/* Focus styles for accessibility */
+.elementor-3d-model-container:focus-within {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    .elementor-3d-model-loading-overlay,
+    .elementor-3d-model-error {
+        display: none !important;
+    }
+
+    .elementor-3d-model-canvas {
+        display: block !important;
+    }
+}

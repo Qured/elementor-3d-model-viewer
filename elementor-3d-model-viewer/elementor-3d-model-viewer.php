@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Elementor 3D Model Viewer
  * Description: Custom Elementor widget for displaying 3D models with lighting, integrated with ACF for per-post model configuration
- * Version: 1.0.0
- * Author: Your Name
+ * Version: 1.0.1
+ * Author: Johan Snöborgs
  * Text Domain: elementor-3d-model
  * Elementor tested up to: 4.4.2
  * Elementor Pro tested up to: 4.4.2
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly
 }
 
-define( 'ELEMENTOR_3D_MODEL_VERSION', '1.0.0' );
+define( 'ELEMENTOR_3D_MODEL_VERSION', '1.0.1' );
 define( 'ELEMENTOR_3D_MODEL_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ELEMENTOR_3D_MODEL_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
